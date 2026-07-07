@@ -1,0 +1,140 @@
+{
+  "Crazing": {
+    "id": "crazing",
+    "name": "Crazing",
+    "severity": "Medium",
+    "icon": "⚡",
+    "short_description": "Fine, interconnected cracks forming a network pattern on the metal surface.",
+    "appearance": "Hairline cracks that often appear in a spider-web or map-like pattern. Usually shallow but can spread under stress.",
+    "causes": [
+      "Thermal stress during cooling or heat treatment",
+      "Hydrogen embrittlement in steel",
+      "Over-tensioning during rolling or forming",
+      "Rapid temperature changes in production"
+    ],
+    "impact": "Reduces fatigue strength and can lead to premature failure under cyclic loading. May allow corrosion to penetrate deeper.",
+    "detection": "Visual inspection under good lighting; dye penetrant testing for subtle cases; ultrasonic testing for subsurface propagation.",
+    "prevention": [
+      "Control cooling rates during heat treatment",
+      "Manage hydrogen levels in pickling processes",
+      "Optimize rolling temperature and reduction ratios",
+      "Implement stress-relief annealing where needed"
+    ],
+    "industry_standards": "Flagged in ISO 10160 and ASTM steel surface quality guidelines when crack density exceeds acceptance limits."
+  },
+  "Inclusion": {
+    "id": "inclusion",
+    "name": "Inclusion",
+    "severity": "High",
+    "icon": "●",
+    "short_description": "Non-metallic particles or foreign material embedded in or on the steel surface.",
+    "appearance": "Dark spots, streaks, or irregular patches contrasting with the base metal. Size varies from pinpoints to several millimeters.",
+    "causes": [
+      "Slag or oxides trapped during casting",
+      "Inadequate desulfurization or deoxidation",
+      "Contaminated raw materials or scrap",
+      "Refractory particles from ladles or molds"
+    ],
+    "impact": "Acts as stress concentrators causing local weakness. Can initiate cracks and reduce formability and weld quality.",
+    "detection": "Surface visual inspection, magnetic particle testing, metallographic cross-section analysis.",
+    "prevention": [
+      "Improve steel cleanliness through vacuum degassing",
+      "Use clean scrap and controlled alloy additions",
+      "Maintain refractory linings in casting equipment",
+      "Increase stirring and floating time for inclusions"
+    ],
+    "industry_standards": "Classified under ISO 4967 for inclusion rating; critical for automotive and aerospace grade steel."
+  },
+  "Patches": {
+    "id": "patches",
+    "name": "Patches",
+    "severity": "Low to Medium",
+    "icon": "◼",
+    "short_description": "Stained, discolored, or unevenly coated areas on the metal surface.",
+    "appearance": "Irregular patches of different color, texture, or reflectivity. Often appear as dull or oxidized zones against a brighter background.",
+    "causes": [
+      "Uneven pickling or acid cleaning",
+      "Localized oxidation during storage",
+      "Improper coating or oil application",
+      "Water spots or chemical residue after washing"
+    ],
+    "impact": "Primarily aesthetic but can indicate underlying corrosion or poor surface preparation before coating. May affect paint adhesion.",
+    "detection": "Visual comparison against reference samples; gloss and color measurement instruments.",
+    "prevention": [
+      "Uniform acid concentration and exposure time in pickling",
+      "Proper drying after water rinses",
+      "Consistent application of protective oils or coatings",
+      "Controlled humidity in storage areas"
+    ],
+    "industry_standards": "Evaluated under surface finish specifications in customer quality agreements and EN 10163."
+  },
+  "Pitted": {
+    "id": "pitted",
+    "name": "Pitted",
+    "severity": "High",
+    "icon": "◎",
+    "short_description": "Small cavities or holes formed on the metal surface, typically from corrosion or chemical attack.",
+    "appearance": "Numerous tiny depressions scattered across the surface, resembling orange peel or pinholes. Depth can range from microns to millimeters.",
+    "causes": [
+      "Localized corrosion (pitting corrosion)",
+      "Gas evolution during solidification leaving voids",
+      "Aggressive chemical cleaning agents",
+      "Chloride contamination in moist environments"
+    ],
+    "impact": "Severely reduces corrosion resistance and structural integrity in thin sections. Pits act as crack initiation sites.",
+    "detection": "Visual inspection, profilometry for depth measurement, electrochemical testing for corrosion susceptibility.",
+    "prevention": [
+      "Use corrosion-resistant alloys where appropriate",
+      "Control chloride and moisture exposure",
+      "Apply protective coatings promptly after processing",
+      "Optimize degassing during casting"
+    ],
+    "industry_standards": "Pitting is a reject criterion under NACE MR0175 for sour service and ISO 8503 for surface profile."
+  },
+  "Rolled": {
+    "id": "rolled",
+    "name": "Rolled",
+    "severity": "Medium",
+    "icon": "≋",
+    "short_description": "Rolled-in scale, oxide layers, or debris pressed into the surface during hot rolling.",
+    "appearance": "Elongated streaks or bands parallel to the rolling direction. Often appear as dark lines or scale pockets embedded in the surface.",
+    "causes": [
+      "Insufficient descaling before rolling passes",
+      "Oxide scale re-entering the roll bite",
+      "Low rolling temperature allowing scale formation",
+      "Worn or contaminated work rolls"
+    ],
+    "impact": "Creates surface discontinuities affecting paintability and appearance. Can cause laminations if scale is deeply embedded.",
+    "detection": "Visual inspection along rolling direction; acid pickling reveals embedded scale; ultrasonic testing for laminations.",
+    "prevention": [
+      "High-pressure descaling before each rolling pass",
+      "Maintain optimal rolling temperatures",
+      "Regular roll grinding and cleaning schedules",
+      "Monitor scale breaker performance"
+    ],
+    "industry_standards": "Covered under hot-rolled steel surface quality classes in EN 10025 and JIS G 3131."
+  },
+  "Scratches": {
+    "id": "scratches",
+    "name": "Scratches",
+    "severity": "Low to Medium",
+    "icon": "╱",
+    "short_description": "Linear mechanical marks caused by contact with tools, rollers, or handling equipment.",
+    "appearance": "Straight or curved lines gouged or scraped into the surface. Depth varies from superficial polish marks to deep grooves.",
+    "causes": [
+      "Contact with sharp edges during handling",
+      "Abrasive particles on rollers or guides",
+      "Improper stacking or transport methods",
+      "Tool marks during slitting or shearing"
+    ],
+    "impact": "Stress risers in structural applications; cosmetic defects in exposed surfaces; entry points for corrosion if deep enough.",
+    "detection": "Visual inspection under angled lighting; tactile feel with calibrated fingernail or feeler gauge.",
+    "prevention": [
+      "Use protective interleaving paper during stacking",
+      "Keep handling equipment surfaces clean and smooth",
+      "Train operators on proper lifting techniques",
+      "Install edge protectors on coils and sheets"
+    ],
+    "industry_standards": "Scratch depth limits defined per product grade in ASTM A568 and customer-specific surface quality specs."
+  }
+}

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>MetalDefect AI — Surface Defect Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/static/css/style.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="nav-brand">
+      <span class="brand-icon">⬡</span>
+      <span class="brand-text">MetalDefect<span class="accent">AI</span></span>
+    </div>
+    <ul class="nav-links">
+      <li><a href="#dashboard" class="nav-link active">Dashboard</a></li>
+      <li><a href="#defects" class="nav-link">Defect Library</a></li>
+      <li><a href="#classifier" class="nav-link">AI Classifier</a></li>
+      <li><a href="#gallery" class="nav-link">Gallery</a></li>
+    </ul>
+    <div class="model-badge" id="modelBadge">Checking model…</div>
+  </nav>
+
+  <main>
+    <!-- Dashboard -->
+    <section id="dashboard" class="section hero">
+      <div class="hero-content">
+        <p class="eyebrow">NEU Metal Surface Dataset</p>
+        <h1>Steel Surface Defect<br><span class="gradient-text">Intelligence Platform</span></h1>
+        <p class="hero-desc">
+          Explore six critical metal surface defect types, browse the full dataset,
+          and classify new images with AI-powered detection.
+        </p>
+        <div class="hero-actions">
+          <a href="#classifier" class="btn btn-primary">Analyze Image</a>
+          <a href="#defects" class="btn btn-secondary">Browse Defects</a>
+        </div>
+      </div>
+      <div class="stats-grid" id="statsGrid">
+        <div class="stat-card skeleton"></div>
+        <div class="stat-card skeleton"></div>
+        <div class="stat-card skeleton"></div>
+        <div class="stat-card skeleton"></div>
+      </div>
+    </section>
+
+    <!-- Defect Library -->
+    <section id="defects" class="section">
+      <div class="section-header">
+        <h2>Defect Library</h2>
+        <p>Detailed reference for each of the six NEU surface defect categories.</p>
+      </div>
+      <div class="defect-grid" id="defectGrid"></div>
+      <div class="defect-detail-panel hidden" id="defectDetail">
+        <button class="close-btn" id="closeDetail" aria-label="Close">&times;</button>
+        <div id="defectDetailContent"></div>
+      </div>
+    </section>
+
+    <!-- AI Classifier -->
+    <section id="classifier" class="section">
+      <div class="section-header">
+        <h2>AI Defect Classifier</h2>
+        <p>Upload a metal surface image to identify the defect type and get full details.</p>
+      </div>
+      <div class="classifier-layout">
+        <div class="upload-zone" id="uploadZone">
+          <input type="file" id="fileInput" accept="image/*" hidden>
+          <div class="upload-icon">📷</div>
+          <p class="upload-title">Drop an image here or click to browse</p>
+          <p class="upload-hint">Supports BMP, JPG, PNG — max 16 MB</p>
+        </div>
+        <div class="preview-panel hidden" id="previewPanel">
+          <img id="previewImage" alt="Uploaded preview">
+          <button class="btn btn-secondary btn-sm" id="clearUpload">Clear</button>
+        </div>
+        <div class="result-panel hidden" id="resultPanel">
+          <div class="result-header">
+            <span class="result-label">Detected Defect</span>
+            <span class="severity-badge" id="resultSeverity"></span>
+          </div>
+          <h3 id="resultClass"></h3>
+          <div class="confidence-bar-wrap">
+            <div class="confidence-bar" id="confidenceBar"></div>
+          </div>
+          <p class="confidence-text" id="confidenceText"></p>
+          <p class="result-desc" id="resultDesc"></p>
+          <div class="prediction-list" id="predictionList"></div>
+          <div class="result-details" id="resultDetails"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="section">
+      <div class="section-header">
+        <h2>Dataset Gallery</h2>
+        <p>Browse real samples from the train, validation, and test splits.</p>
+      </div>
+      <div class="gallery-controls">
+        <div class="control-group">
+          <label for="galleryCategory">Category</label>
+          <select id="galleryCategory"></select>
+        </div>
+        <div class="control-group">
+          <label for="gallerySplit">Split</label>
+          <select id="gallerySplit">
+            <option value="train">Train</option>
+            <option value="valid">Validation</option>
+            <option value="test">Test</option>
+          </select>
+        </div>
+      </div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+      <p class="gallery-count" id="galleryCount"></p>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>MetalDefect AI · NEU Metal Surface Defect Dataset · 6 defect classes · 1,800 images</p>
+  </footer>
+
+  <div class="lightbox hidden" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose">&times;</button>
+    <img id="lightboxImage" alt="Enlarged sample">
+    <p id="lightboxCaption"></p>
+  </div>
+
+  <script src="/static/js/main.js"></script>
+</body>
+</html>
