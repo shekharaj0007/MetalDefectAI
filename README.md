@@ -91,7 +91,6 @@ Unlike traditional defect detection systems that require manual inspection, Meta
 ## Gallery — Rolled
 
 ![Rolled](assets/Gallery-Rolled.png)
-
 ---
 
 ## Gallery — Scratches
