@@ -1,6 +1,6 @@
 # 🔩 MetalDefectAI
 ### AI-Powered Metal Surface Defect Detection using Deep Learning
-
+LIVE DEPLOYMENT AT https://metaldefectai.onrender.com/
 MetalDefectAI is a Computer Vision application that automatically identifies defects on metal surfaces using Deep Learning. The platform provides an intuitive web interface where users can upload an image, classify the defect, explore defect categories, and browse real industrial dataset samples.
 
 Unlike traditional defect detection systems that require manual inspection, MetalDefectAI provides fast, accurate, and scalable AI-based defect classification.
